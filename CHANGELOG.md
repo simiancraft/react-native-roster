@@ -1,3 +1,5 @@
+## [2.1.5](https://github.com/simiancraft/react-native-roster/compare/v2.1.4...v2.1.5) (2026-11-29)
+
 ## [2.1.4](https://github.com/simiancraft/react-native-roster/compare/v2.1.3...v2.1.4) (2026-11-16)
 
 ## [2.1.3](https://github.com/simiancraft/react-native-roster/compare/v2.1.2...v2.1.3) (2026-09-23)
